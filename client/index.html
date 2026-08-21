@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">SKILL COMMUNITY</p>
+        <h1>Find your next learning match.</h1>
+        <p>Explore people who can teach the skills you want to learn.</p>
+      </section>
+      <form id="search-form">
+        <label for="skill">Skill to learn</label>
+        <div class="search">
+          <input id="skill" value="JavaScript" placeholder="e.g. JavaScript" />
+          <button>Find matches</button>
+        </div>
+      </form>
+      <p id="message" class="notice">Search for people who can teach a skill.</p>
+      <section id="results" class="results" aria-live="polite"></section>
+      <section class="add-person">
+        <p class="eyebrow">GROW THE COMMUNITY</p>
+        <h2>Add a person and their skills</h2>
+        <p>New skills are created automatically when you add them.</p>
+        <form id="person-form" class="person-form">
+          <label>Name<input id="name" required placeholder="e.g. Priya" /></label>
+          <label>City<input id="city" required placeholder="e.g. Chennai" /></label>
+          <label>Skill they can teach<input id="offered-skill" required placeholder="e.g. Cooking" /></label>
+          <label>Skill they want to learn<input id="desired-skill" required placeholder="e.g. Python" /></label>
+          <button type="submit">Add person</button>
+        </form>
+        <p id="add-message" class="notice" aria-live="polite"></p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
